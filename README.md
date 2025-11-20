@@ -108,8 +108,7 @@ This produces **robust, controlled, safe AI output**.
 # 📦 Installation
 
 ### 1. Clone the repository
-https://github.com/
-<@himanshujain1official>/multi-agent-safety-system.git
+https://github.com/<@himanshujain1official>/multi-agent-safety-system.git
 cd multi-agent-safety-system
 
 ### 2. Install dependencies
